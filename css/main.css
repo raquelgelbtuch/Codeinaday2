@@ -1,0 +1,28 @@
+h1{
+    color: red;
+    background-color: yellow;
+    text-align: center;
+}
+
+.important {
+    color: teal;
+}
+
+.list{
+    float: left;
+    color: darkmagenta;
+    border:  3px dashed yellow;
+    background-color: aquamarine;
+    padding: 14px;
+    width: 48%;
+
+}
+@media screen and (max-width: 600px){
+    body {
+        background: lightgreen; 
+    }
+}
+
+.responsiveimg{
+    width: 100%;
+}
